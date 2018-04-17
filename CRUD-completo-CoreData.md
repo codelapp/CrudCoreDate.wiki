@@ -1,0 +1,1 @@
+Aplicación de ejemplo, donde realizo un CRUD en IOS usando CoreData y TableView para manejar los datos
